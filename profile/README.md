@@ -31,5 +31,12 @@
 
 ## 开发者起点（拿来即用）
 
-- [epay-sdk-nodejs](https://github.com/xiaodou-official/epay-sdk-nodejs)：易支付协议（MD5 签名家族）Node.js SDK——建单（`submit.php` / `mapi.php`）、查单（`api.php`）、异步通知验签，零依赖，金标向量离线自检。
+**易支付协议家族 SDK（同一组金标向量四端互证——多个语言算出同一个签名才是真的对）**：
+[epay-sdk-nodejs](https://github.com/xiaodou-official/epay-sdk-nodejs)（零依赖）·
+[epay-sdk-python](https://github.com/xiaodou-official/epay-sdk-python)（仅标准库）·
+[epay-sdk-java](https://github.com/xiaodou-official/epay-sdk-java)（JDK17 零构建工具）·
+[epay-sdk-php](https://github.com/xiaodou-official/epay-sdk-php)（PHP8+ 标准函数）。
+建单（`submit.php` / `mapi.php`）、查单（`api.php`）、异步通知验签，全部附离线金标自检。
+
+- [epay-config-templates](https://github.com/xiaodou-official/epay-config-templates)：独角数卡 / New API / Sub2API / done-hub / GPT-WEB-JAVA / orion-key 逐字段配置模板＋常见失败排错。
 - [payment-webhook-starter](https://github.com/xiaodou-official/payment-webhook-starter)：支付回调（XD-Webhook-v1）验签＋幂等去重最小可跑示例——原始字节验签、eventId 去重、失败可重试，三条红线用可运行代码钉住。
