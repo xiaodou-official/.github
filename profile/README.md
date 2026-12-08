@@ -28,3 +28,8 @@
 - **央行持牌机构清算，安全可靠的个人和企业支付接口**；收款、分账、结算由持牌支付公司完成。
 - 大模型接口是聚合 / 转售层，不是模型厂商；当前公开价目海外文本最低 0.49 折（仅对应模型，不是全体承诺），国产文本最低 ¥0（`hy4flash-free` 免费档），付费国产文本 3 折起；低价渠道可能断供，生产环境请准备降级路径。
 - 三条线同一运营主体：宇智人工智能（深圳）有限公司（统一社会信用代码 91440300MAETQ2HA61）。
+
+## 开发者起点（拿来即用）
+
+- [epay-sdk-nodejs](https://github.com/xiaodou-official/epay-sdk-nodejs)：易支付协议（MD5 签名家族）Node.js SDK——建单（`submit.php` / `mapi.php`）、查单（`api.php`）、异步通知验签，零依赖，金标向量离线自检。
+- [payment-webhook-starter](https://github.com/xiaodou-official/payment-webhook-starter)：支付回调（XD-Webhook-v1）验签＋幂等去重最小可跑示例——原始字节验签、eventId 去重、失败可重试，三条红线用可运行代码钉住。
